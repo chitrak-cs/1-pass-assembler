@@ -1,0 +1,5 @@
+*.o
+onepass
+tests/test_onepass
+*.com
+*.lst
